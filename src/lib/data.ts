@@ -309,9 +309,9 @@ export const experiences: Experience[] = [
   },
   {
     id: '4',
-    title: 'Asisten Dosen',
+    title: 'Asisten Dosen / Lab Assistant',
     company: 'Universitas Bumigora',
-    period: '2023 - Sekarang',
+    period: 'Agu 2025 - Sekarang',
     description: [
       'Mendukung dosen dalam praktikum dan tutorial',
       'Mentoring siswa dalam sesi praktik',
@@ -319,6 +319,16 @@ export const experiences: Experience[] = [
       'Evaluasi dan feedback untuk mahasiswa'
     ],
     type: 'Teknis'
+  },
+  {
+    id: '6',
+    title: 'Bebras Educator',
+    company: 'Bebras',
+    period: 'Jul 2024 - Sekarang',
+    description: [
+      'Mengajar dan mendampingi peserta dalam kegiatan Bebras'
+    ],
+    type: 'Pengajaran'
   },
   {
     id: '5',
@@ -380,10 +390,10 @@ export const contactInfo: ContactInfo = {
 // Timeline Pendidikan
 export const education = [
   {
-    period: '2025 - Sekarang',
+    period: 'Sep 2024 - Sekarang',
     institution: 'Universitas Bumigora',
-    degree: 'Mahasiswa Aktif',
-    description: 'Sedang menempuh pendidikan tinggi dengan fokus pada pengembangan teknologi dan pemrograman.'
+    degree: 'Mahasiswa Computer Science',
+    description: 'Menempuh pendidikan Computer Science sejak September 2024 dengan fokus pada pengembangan teknologi dan pemrograman.'
   },
   {
     period: '2020 - 2023',

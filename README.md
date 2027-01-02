@@ -191,7 +191,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Phone**: +62 851 9845 7985
 - **Location**: Mataram, Sekarbela, Kekalik
 - **GitHub**: [@alfinagustiar](https://github.com/alfinagustiar)
-- **Instagram**: [@alfinagustiar](https://instagram.com/alfinagustiar)
+- **Instagram**: [@alvinagustiarr](https://instagram.com/alvinagustiarr)
 
 ## 🙏 Acknowledgments
 

@@ -48,14 +48,14 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://alvinagustiar.vercel.app'),
+  metadataBase: new URL('https://alvinagustiar.com'),
   alternates: {
     canonical: '/',
   },
   openGraph: {
     title: 'Alvin Agustiar - Frontend Developer & Freelancer Web & Mobile',
     description: 'Portfolio Alvin Agustiar, Frontend Developer dan Freelancer Web & Mobile yang ahli dalam Flutter, React.js, dan pengembangan aplikasi mobile.',
-    url: 'https://alvinagustiar.vercel.app',
+    url: 'https://alvinagustiar.com',
     siteName: 'Portfolio Alvin Agustiar',
     images: [
       {
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
     title: 'Alvin Agustiar - Frontend Developer & Freelancer Web & Mobile',
     description: 'Portfolio Alvin Agustiar, Frontend Developer dan Freelancer Web & Mobile yang ahli dalam Flutter, React.js, dan pengembangan aplikasi mobile.',
     images: ['/logo.png'],
-    creator: '@alvinagustiar',
+    creator: '@alvinagustiarr',
   },
   robots: {
     index: true,
@@ -85,9 +85,6 @@ export const metadata: Metadata = {
       'max-image-preview': 'large',
       'max-snippet': -1,
     },
-  },
-  verification: {
-    google: 'your-google-verification-code',
   },
   category: 'technology',
   classification: 'Portfolio Website',
@@ -125,10 +122,10 @@ export default function RootLayout({
               "name": "Alvin Agustiar",
               "jobTitle": "Frontend Developer & Freelancer",
               "description": "Developer muda yang passionate dalam pengembangan aplikasi mobile dan web",
-              "url": "https://alvinagustiar.vercel.app",
+              "url": "https://alvinagustiar.com",
               "sameAs": [
                 "https://github.com/alvinagustiar",
-                "https://instagram.com/alvinagustiar",
+                "https://instagram.com/alvinagustiarr",
               ],
               "address": {
                 "@type": "PostalAddress",
@@ -163,8 +160,7 @@ export default function RootLayout({
         <meta name="distribution" content="Global" />
         <meta name="rating" content="General" />
         <meta name="revisit-after" content="7 days" />
-        <meta name="google-site-verification" content="your-google-verification-code" />
-        
+
         {/* Preconnect for Performance */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

@@ -11,7 +11,8 @@ import Footer from '@/components/Footer';
 import Services from '@/components/Services';
 import WorkExperience from '@/components/WorkExperience';
 import WhyHire from '@/components/WhyHire';
-import Testimonials from '@/components/Testimonials';
+// Testimoni disembunyikan sampai owner membuktikan izin tertulis dari pemberi testimoni.
+// import Testimonials from '@/components/Testimonials';
 import CTA from '@/components/CTA';
 import Blog from '@/components/Blog';
 
@@ -25,7 +26,7 @@ export default function Home() {
         <WorkExperience />
         <WhyHire />
         <Projects />
-        <Testimonials />
+        {/* <Testimonials /> disembunyikan: menunggu bukti izin tertulis (lihat import di atas). */}
         <CTA />
         <About />
         <Skills />
